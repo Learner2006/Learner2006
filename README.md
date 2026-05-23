@@ -1,77 +1,62 @@
-# Hi, I'm Anushka! 👋 (@Learner2006)
+# Anushka Mittal
 
-### 🚀 Software Developer | Real-Time Systems & Backend Enthusiast
+Software developer focused on building systems that think, respond, and scale.
 
-I enjoy building interactive systems that feel real-time and alive — where every action triggers an immediate response, creating smooth and engaging user experiences.
-
----
-
-## 🛠️ Technical Toolkit
-
-* **Languages:** Python, OOPs in C++, JavaScript (ES6+)
-* **Real-Time & Networking:** WebSockets, Socket.IO, Yjs (CRDTs)
-* **Backend & Systems:** FastAPI/Flask, REST APIs, Event-Driven Architecture
-* **Infrastructure:** Docker (sandboxed execution)
-* **Frontend:** React (learning), Web Audio API, Canvas API
+Currently building **ForeTrace** — a structural intelligence platform that analyzes what companies are actually becoming, using SEC filings, market signals, and historical analogs. Not predictions. Evidence.
 
 ---
 
-## 🏗️ Featured Projects
+## Projects
 
-### ⚡ [Pycollab](https://github.com/Learner2006/pycollab)
+### [ForeTrace](https://github.com/Learner2006/foretrace) — Active Development
+Company market intelligence platform. Parses structural signals from SEC filings to surface how a company's health, positioning, and risk profile is evolving over time. Covers 200+ companies across analysis, comparison, and watchlist workflows.
 
-**Real-time collaborative code editor**
-
-* Built real-time multi-user sync using **WebSockets + Socket.IO**
-* Implemented **Yjs (CRDTs)** for conflict-free collaboration
-* Designed a **Docker-based sandbox** for secure code execution
-* Handled session state, room management, and disconnect recovery
-
-📂 Source Code: https://github.com/Learner2006/pycollab
+`JavaScript` · `Structural Analysis` · `Financial Intelligence`
 
 ---
 
-### 🎵 [Pulse Beat](https://pullsebeat.netlify.app)
+### [PyCollab](https://github.com/Learner2006/pycollab) · [Live](https://pycollab.vercel.app)
+Real-time collaborative code editor. Multi-user sync via WebSockets + Socket.IO, conflict-free editing with Yjs (CRDTs), and secure sandboxed execution via Docker. Built for the hard parts: session state, room management, disconnect recovery.
 
-**Real-time audio processing & interactive system**
-
-* Built an audio engine using the **Web Audio API**
-* Achieved smooth rendering at ~60 FPS
-* Designed gameplay logic based on live audio signals
-
-🔗 **Live Demo:** https://pullsebeat.netlify.app  
-📂 **Source Code:** https://github.com/Learner2006/pulsebeat
+`Python` · `WebSockets` · `CRDTs` · `Docker`
 
 ---
 
-## 🔮 What I'm Exploring
+### [Pulse Beat](https://github.com/Learner2006/pulsebeat) · [Live](https://pullsebeat.netlify.app)
+Rhythm-reactive arcade game where audio is the engine, not the background. Built on the Web Audio API with gameplay logic driven entirely by live audio signals. Renders at ~60 FPS.
 
-* Scaling real-time systems (WebSockets, concurrency)
-* System design fundamentals for backend applications
-* Trade-offs between **CRDTs vs Operational Transformation**
-* Secure and scalable execution environments
+`JavaScript` · `Web Audio API` · `Canvas API`
 
 ---
 
-## 🧠 Problem Solving
+### Ideas I Dropped
 
-* Solved **80+ problems on GeeksforGeeks**
-* Practicing **DSA (Trees, DP, Arrays)** in Python 
+Not everything ships. Some things teach more by failing.
 
----
-
-## 🎯 Currently Looking For
-
-* Software Development / Backend Internships
-* Opportunities to work on real-world systems
+**VibeCheck** — AI outfit assistant. Got architecturally complex fast; paused to rethink scope.  
+**TeamFlow** — SaaS workspace tool. Shelved after realizing the problem I was solving wasn't mine to solve.
 
 ---
 
-## 📫 Connect With Me
+## Currently Exploring
 
-* LinkedIn: https://linkedin.com/in/anushkaamittal
-* Email: [anushkaa.mittal04@gmail.com](mailto:anushkaa.mittal04@gmail.com)
+- Agentic AI — how agents actually work, not just what they claim to do
+- WebSockets in depth — real-time systems that feel alive
+- Language patterns — Thai, currently
 
 ---
 
-**I like building systems that feel real-time, responsive, and alive.**
+## Stack
+
+**Languages** — Python, JavaScript (ES6+), C++  
+**Real-Time** — WebSockets, Socket.IO, Yjs (CRDTs)  
+**Backend** — FastAPI, Flask, REST, Event-Driven Architecture  
+**Infrastructure** — Docker  
+**Frontend** — React, Tailwind CSS, Framer Motion, Web Audio API, Canvas API  
+
+---
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/anushkaamittal) · anushkaa.mittal04@gmail.com
+
